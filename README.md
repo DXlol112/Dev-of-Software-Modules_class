@@ -15,6 +15,7 @@
 |   5   | — | [Отчёт по проверке типов](lesson_05/hw/otchet_python.md) |
 |   6   | — | [Отчёт по проверке типов: Pylance и mypy](lesson_06/hw/otchet_06.md) |
 |   7   | — | [Отчёт о докстрингах в VS Code](lesson_07/hw/otchet_07.md) |
+|   8   | — | [Практикум по ООП «Три декабрьские заявки»](lesson_08/hw/praktikum-oop-dekabrskie-zayavki.md) |
 
 ## Структура
 
@@ -153,9 +154,13 @@
 │   └── hw/
 │       └── hw-04.md
 ├── lesson_05/
+│   ├── class/
+│   │   └── .gitkeep
 │   └── hw/
 │       └── otchet_python.md
 ├── lesson_06/
+│   ├── class/
+│   │   └── .gitkeep
 │   └── hw/
 │       ├── otchet-kafe-start/
 │       │   ├── .vscode/
@@ -194,6 +199,8 @@
 │       │   └── rezhimy.py
 │       └── otchet_06.md
 ├── lesson_07/
+│   ├── class/
+│   │   └── .gitkeep
 │   └── hw/
 │       ├── otchet-kafe-start/
 │       │   ├── .vscode/
@@ -231,6 +238,9 @@
 │       │   ├── README.md
 │       │   └── requirements.txt
 │       └── otchet_07.md
+├── lesson_08/
+│   └── hw/
+│       └── praktikum-oop-dekabrskie-zayavki.md
 ├── .gitignore
 ├── LICENSE
 └── README.md
